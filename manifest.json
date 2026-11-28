@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Examly PAT Login Helper",
+  "version": "1.1.0",
+  "description": "Opens the Examly portal and assists with the two-step login flow.",
+  "permissions": ["tabs", "scripting"],
+  "host_permissions": ["https://vsb437.examly.io/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
